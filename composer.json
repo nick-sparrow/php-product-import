@@ -1,0 +1,39 @@
+{
+    "name": "nick-sparrow/php-product-import",
+    "description": "Lightweight Excel/CSV product import pipeline with column mapping, validation, and normalized output.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "csv",
+        "ecommerce",
+        "excel",
+        "import",
+        "product",
+        "xlsx"
+    ],
+    "require": {
+        "php": "^8.2",
+        "ext-mbstring": "*",
+        "ext-simplexml": "*",
+        "ext-zip": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5 || ^12.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "NickSparrow\\ProductImport\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NickSparrow\\ProductImport\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
